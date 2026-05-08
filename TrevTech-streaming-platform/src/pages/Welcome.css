@@ -1,0 +1,105 @@
+/* Welcome Page Styles */
+
+.welcome {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, rgba(128,0,128,0.2), transparent);
+  z-index: 1;
+}
+
+.welcome-content {
+  z-index: 2;
+  text-align: center;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.title {
+  font-size: 60px;
+  color: purple;
+  margin-bottom: 10px;
+  animation: slideDown 1s ease forwards;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #ccc;
+  margin-bottom: 30px;
+  animation: fadeIn 2s ease forwards;
+}
+
+.enter-btn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  background: linear-gradient(45deg, purple, #6d28d9);
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(128, 0, 128, 0.5);
+}
+
+.enter-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px rgba(128, 0, 128, 0.9);
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(128, 0, 128, 0.2);
+  animation: float 10s infinite ease-in-out;
+}
+
+.c1 {
+  width: 200px;
+  height: 200px;
+  top: 10%;
+  left: 20%;
+}
+
+.c2 {
+  width: 300px;
+  height: 300px;
+  bottom: 10%;
+  right: 20%;
+  animation-delay: 2s;
+}
+
+.c3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 70%;
+  animation-delay: 4s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0); }
+}

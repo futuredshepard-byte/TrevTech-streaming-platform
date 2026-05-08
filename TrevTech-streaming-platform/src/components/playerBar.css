@@ -1,0 +1,82 @@
+.player-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+
+  width: 100%;
+  height: 90px;
+
+  background: #181818;
+  border-top: 1px solid #333;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 20px;
+  z-index: 1000;
+}
+
+/* LEFT */
+.player-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 30%;
+}
+
+.player-left img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.player-left h4 {
+  color: white;
+  font-size: 14px;
+}
+
+.player-left p {
+  color: gray;
+  font-size: 12px;
+}
+
+/* CENTER */
+.player-center {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+  color: purple;
+}
+
+/* PROGRESS BAR */
+.player-center input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+}
+
+.player-bar {
+  background: red;
+}
